@@ -2,7 +2,7 @@
 
 ## 🧠 Project Overview
 
-The AI Contract Risk Analysis System is an intelligent AI-powered platform designed to automate the review, analysis, and risk assessment of legal and business contracts using Large Language Models (LLMs), OCR, and Document Intelligence technologies.
+The AI Contract Risk Analysis System is an intelligent AI powered platform designed to automate the review, analysis, and risk assessment of legal and business contracts using Large Language Models (LLMs), OCR, and Document Intelligence technologies.
 
 The system processes contracts in PDF, scanned, or image formats, extracts textual and structural information, analyses contractual clauses, identifies potential legal and financial risks, and generates structured summaries in real time. It helps businesses, legal teams, and freelancers reduce manual review effort, improve accuracy, and accelerate contract decision-making workflows.
 
