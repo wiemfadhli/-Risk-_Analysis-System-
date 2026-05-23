@@ -1,4 +1,10 @@
 # AI Contract Risk Analysis System (LLM • OCR • Document Intelligence • NLP)
+![Python](https://img.shields.io/badge/python-3.10-blue)
+![LLM](https://img.shields.io/badge/LLM-OpenAI%20%2F%20HuggingFace-purple)
+![OCR](https://img.shields.io/badge/OCR-Document%20Intelligence-orange)
+![Flask](https://img.shields.io/badge/Flask-Backend-black)
+![React](https://img.shields.io/badge/React-Frontend-blue)
+![Docker](https://img.shields.io/badge/Docker-Containerized-blue)
 
 ## 🧠 Project Overview
 
