@@ -6,7 +6,7 @@
 ![React](https://img.shields.io/badge/React-Frontend-blue)
 ![Docker](https://img.shields.io/badge/Docker-Containerized-blue)
 
-## 🧠 Project Overview
+##  Project Overview
 
 The AI Contract Risk Analysis System is an intelligent AI powered platform designed to automate the review, analysis, and risk assessment of legal and business contracts using Large Language Models (LLMs), OCR, and Document Intelligence technologies.
 
@@ -14,29 +14,29 @@ The system processes contracts in PDF, scanned, or image formats, extracts textu
 
 ---
 
-## ⚙️ Key Features
+##  Key Features
 
-- 📄 Upload contracts in PDF, scanned, or image formats
-- 🧠 OCR-based text extraction and intelligent document parsing
-- 🤖 AI-powered contract understanding using Large Language Models (LLMs)
-- ⚠️ Automated contract risk detection:
+-  Upload contracts in PDF, scanned, or image formats
+- CR-based text extraction and intelligent document parsing
+-  AI-powered contract understanding using Large Language Models (LLMs)
+-  Automated contract risk detection:
   - Payment and financial risks
   - Legal liabilities and compliance issues
   - Missing clauses and incomplete terms
   - Ambiguous or unclear contractual language
-- 📊 Structured contract summaries:
+-  Structured contract summaries:
   - Parties involved
   - Obligations and responsibilities
   - Important deadlines and timelines
   - Critical clauses and conditions
-- 🔍 Clause-by-clause explanation in simple English
-- 💬 AI chatbot for contract-related questions and insights
-- 📑 Automated metadata extraction and contract classification
-- ⚡ Scalable and fast document processing pipeline
+-  Clause-by-clause explanation in simple English
+- AI chatbot for contract-related questions and insights
+-  Automated metadata extraction and contract classification
+-  Scalable and fast document processing pipeline
 
 ---
 
-## 🧩 Challenges Solved
+## Challenges Solved
 
 - Processing scanned contracts with poor image quality
 - Extracting structured information from unstructured legal documents
@@ -47,7 +47,7 @@ The system processes contracts in PDF, scanned, or image formats, extracts textu
 
 ---
 
-## 📈 Results & Impact
+##  Results & Impact
 
 - Reduced contract review time from hours to seconds
 - Improved risk visibility for legal and non-legal users
@@ -57,7 +57,7 @@ The system processes contracts in PDF, scanned, or image formats, extracts textu
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Large Language Models (LLMs)
@@ -70,7 +70,7 @@ The system processes contracts in PDF, scanned, or image formats, extracts textu
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```bash
 AI-Contract-Risk-Analysis/
